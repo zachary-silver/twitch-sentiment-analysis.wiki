@@ -1,5 +1,7 @@
 # Twitch Chat Sentiment Analysis and Data Visualization Dashboard
 
+![Dashboard](https://raw.githubusercontent.com/zachary-silver/twitch-sentiment-analysis/master/client/public/Capture7.PNG)
+
 ### Overview
 
 Twitch is the world’s leading live streaming platform for gamers, with over 7 million monthly streamers and 30 million daily users as of February 2021 [1], and is operated by a subsidiary of Amazon.com, Inc. One of the most important features of Twitch is its chat functionality which provides streamers the ability to easily interact with their viewers who communicate via text and, in many cases, can be used as an indicator of the overall quality of the content being provided. While Twitch provides its own analytics page with access to things like average viewers, unique viewers, unique chatters, and many other useful statistics, they provide nothing with regards to Twitch chat message content in aggregate.
