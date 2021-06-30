@@ -1,3 +1,5 @@
+# Using the Application
+
 ![Dashboard](https://raw.githubusercontent.com/zachary-silver/twitch-sentiment-analysis/master/client/public/Capture.PNG)
 
 ### Login
