@@ -1,3 +1,5 @@
+# Deploying the Application
+
 There are 4 applications and 1 database that must be deployed for the dashboard to function as intended. A Flask server which analyzes message sentiments, an Express server which fulfills requests made by the web client, a chatbot which retrieves Twitch messages, the dashboard web client itself, and a MongoDB database which stores users and messages. From this point on, root will refer to the root directory of this cloned repository.
 
 ### MongoDB Database
